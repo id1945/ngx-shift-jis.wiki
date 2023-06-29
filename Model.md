@@ -1,3 +1,4 @@
+```typescript
 export type Encoding =
     | 'UTF32'
     | 'UTF16'
@@ -91,4 +92,4 @@ export function toZenkakuSpace(data: string): string;
 
 export const version: string;
 export const orders: string[];
-
+```
